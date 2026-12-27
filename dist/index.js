@@ -254,13 +254,12 @@ const generateMarkDownFile = async (markdownFile, newMarkdownFile, baseDir, inde
     closureWriteContents(newMarkdownFile)
   )(markdownFile)
 };
-module.exports = {
-  readContents,
-  writeContents,
-  injectJsDoc,
-  injectFileFencePosts,
-  injectCodeFencePosts,
-  injectToc,
-  generateMarkDownFile
-};
+
+exports.generateMarkDownFile = generateMarkDownFile;
+exports.injectCodeFencePosts = injectCodeFencePosts;
+exports.injectFileFencePosts = injectFileFencePosts;
+exports.injectJsDoc = injectJsDoc;
+exports.injectToc = injectToc;
+exports.readContents = readContents;
+exports.writeContents = writeContents;
 //# sourceMappingURL=index.js.map

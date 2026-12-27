@@ -252,13 +252,17 @@ const generateMarkDownFile = async (markdownFile, newMarkdownFile, baseDir, inde
     closureWriteContents(newMarkdownFile)
   )(markdownFile)
 };
-module.exports = {
-  readContents,
-  writeContents,
-  injectJsDoc,
-  injectFileFencePosts,
-  injectCodeFencePosts,
-  injectToc,
-  generateMarkDownFile
-};
+
+const index = /*#__PURE__*/Object.freeze({
+  __proto__: null,
+  generateMarkDownFile: generateMarkDownFile,
+  injectCodeFencePosts: injectCodeFencePosts,
+  injectFileFencePosts: injectFileFencePosts,
+  injectJsDoc: injectJsDoc,
+  injectToc: injectToc,
+  readContents: readContents,
+  writeContents: writeContents
+});
+
+export { index as default, generateMarkDownFile, injectCodeFencePosts, injectFileFencePosts, injectJsDoc, injectToc, readContents, writeContents };
 //# sourceMappingURL=index.mjs.map
